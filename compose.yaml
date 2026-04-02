@@ -1,0 +1,10 @@
+services:
+  composio-gateway:
+    build:
+      context: .
+    env_file:
+      - .env
+    ports:
+      - "${PORT:-8082}:${PORT:-8082}"
+    command: ["composio-gateway"]
+
